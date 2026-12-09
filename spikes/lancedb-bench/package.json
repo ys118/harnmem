@@ -1,0 +1,15 @@
+{
+  "name": "@harnmem/spike-lancedb",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible LanceDB vs pure-JS index spike for harnmem (not published).",
+  "scripts": {
+    "bench": "node bench.mjs",
+    "bench:write": "node bench.mjs --write-path",
+    "bench:cjk": "node bench.mjs --cjk"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "0.42.1",
+    "apache-arrow": "^21.2.0"
+  }
+}
