@@ -33,7 +33,7 @@
     "cordis.patch.yml"
   ],
   "engines": {
-    "node": ">=22.15"
+    "node": ">=26.15"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json && tsdown -c tsdown.config.ts",

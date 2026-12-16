@@ -12,7 +12,7 @@
 ![CI](https://github.com/ys118/harnmem/actions/workflows/ci.yml/badge.svg)
 ![npm](https://img.shields.io/npm/v/@harnmem/core?label=npm)
 ![Runtime deps: 0](https://img.shields.io/badge/runtime%20deps-0-brightgreen.svg)
-![Node](https://img.shields.io/badge/node-%E2%89%A522.15-blue.svg)
+![Node](https://img.shields.io/badge/node-%E2%89%A526.15-blue.svg)
 
 HarnMem is a portable memory system for coding agents. It stores memories as
 plain Markdown files under `~/.harnmem/`, retrieves them with a local
@@ -112,7 +112,7 @@ the local process, and lifecycle decisions are explainable and reversible.**
 
 ## Quick start
 
-Requirements: **Node.js 22.15+** and **pnpm 10** (`corepack enable`).
+Requirements: **Node.js 26.15+** and **pnpm 10** (`corepack enable`).
 
 ### Install
 
@@ -145,7 +145,7 @@ grok plugin install grok-harnmem --trust
 # user-level hooks, then run Developer: Reload Window
 npx cursor-harnmem
 
-# Hermes Agent memory provider (requires Hermes v0.22.5+ and Node 22.15+ on PATH)
+# Hermes Agent memory provider (requires Hermes v0.22.5+ and Node 26.15+ on PATH)
 hermes plugins install ys118/harnmem/packages/hermes-harnmem --enable
 hermes memory setup
 
@@ -264,7 +264,7 @@ verification trail.
 ### Hermes adapter
 
 Installed through Hermes' own plugin manager (requires Hermes Agent v0.22.5+;
-Node.js 22.15+ must be on PATH because the plugin drives the engine through a
+Node.js 26.15+ must be on PATH because the plugin drives the engine through a
 small Node bridge). The adapter is a Python `MemoryProvider` plugin:
 
 - injects the snapshot through `prefetch()` before each model call — cached in
@@ -459,7 +459,7 @@ the roadmap. Details, per-suite numbers, ablations and gate definitions are in
 | Codex CLI 0.164/0.165 alpha | **Supported** (Windows) | `codex-harnmem` plugin (SessionStart `mcp_tool` hook → developer-message injection + stdio MCP + skill + rollout backfill); verified end to end on the CLI, the TUI trust flow and Codex Desktop; extraction is backfilled until Codex ships SessionEnd hooks |
 | opencode 2.1.4 | **Supported** (2.x) | `opencode-harnmem` plugin (byte-stable `session.hook("context")` snapshot + five native tools + per-turn journaling; child sessions run read-only); verified end to end on the 2.1.4 binary |
 | Grok CLI 1.0.70 | **Supported** (1.0.x) | `grok-harnmem` plugin (memory index via MCP `initialize.instructions` — Grok's `SessionStart` is observe-only; six tools + `/grok-harnmem:memory` + `SessionEnd` extraction from `chat_history.jsonl`; plugin id `harnmem` shadows an auto-loaded `claude-harnmem` so only one MCP server and extractor run); verified end to end on the 1.0.70 binary |
-| Hermes Agent 0.22.5 | **Supported** (Node 22.15+ on PATH) | `hermes-harnmem` Python `MemoryProvider` plugin + vendored-engine Node bridge (per-turn `prefetch` injection with a Python-side snapshot cache, five native tools, detached session-end extraction, read-only subagent/cron sessions); verified end to end on a scratch `HERMES_HOME` (injection, recall, tool write, `hermes plugins validate` clean) |
+| Hermes Agent 0.22.5 | **Supported** (Node 26.15+ on PATH) | `hermes-harnmem` Python `MemoryProvider` plugin + vendored-engine Node bridge (per-turn `prefetch` injection with a Python-side snapshot cache, five native tools, detached session-end extraction, read-only subagent/cron sessions); verified end to end on a scratch `HERMES_HOME` (injection, recall, tool write, `hermes plugins validate` clean) |
 | oh-my-pi 18.14.1 | **Supported** (18.x) | `omp-harnmem` extension plugin (byte-stable `before_agent_start` system-prompt injection + five memory tools + `/memory` command; quit/switch journaling, read-only subagents); verified end to end on the 18.14.1 binary |
 | Other harnesses | Welcome | See the adapter contract and `CONTRIBUTING.md` |
 

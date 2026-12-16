@@ -7,7 +7,7 @@
   "license": "MIT",
   "packageManager": "pnpm@10.33.2",
   "engines": {
-    "node": ">=22.15"
+    "node": ">=26.15"
   },
   "scripts": {
     "build": "pnpm -r build",

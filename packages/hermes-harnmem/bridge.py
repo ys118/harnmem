@@ -33,9 +33,9 @@ _PLUGIN_DIR = Path(__file__).resolve().parent
 BRIDGE_SCRIPT = _PLUGIN_DIR / "lib" / "bridge.mjs"
 VENDOR_ENTRY = _PLUGIN_DIR / "vendor" / "core" / "index.js"
 
-#: Hermes accepts ``node --version`` output from v22.15.0 onward (matches
+#: Hermes accepts ``node --version`` output from v26.15.0 onward (matches
 #: @harnmem/cli engines and the vendored core build target).
-MIN_NODE: Tuple[int, int] = (22, 15)
+MIN_NODE: Tuple[int, int] = (26, 15)
 NODE_PROBE_TIMEOUT_S = 5.0
 
 #: Session-end payloads are handed to a detached bridge process; the bridge
@@ -151,7 +151,7 @@ def bridge_available() -> bool:
 def unavailable_reason() -> str:
     if resolve_node() is None:
         return (
-            "Node.js 22.15 or newer was not found on PATH; harnmem needs it to run the memory engine "
+            "Node.js 26.15 or newer was not found on PATH; harnmem needs it to run the memory engine "
             "(set HARNMEM_NODE to an explicit node binary if it is installed elsewhere)"
         )
     if not BRIDGE_SCRIPT.is_file():

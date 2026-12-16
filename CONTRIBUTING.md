@@ -108,8 +108,8 @@ Open an issue first. Do not open a PR until a maintainer has approved it with
 maintainers' own changes. A PR is mergeable only when it has an approving review
 from the repository owner (@ys118) and all required CI checks are green. Branch
 protection is enforced by GitHub rulesets. Required checks are `build/test` on
-ubuntu-latest with Node 22 and Node 24, `build/test` on windows-latest with
-Node 22, and the `evaluation gates` job on ubuntu-latest.
+ubuntu-latest with Node 26, `build/test` on windows-latest with Node 26, and
+the `evaluation gates` job on ubuntu-latest.
 
 The repository owner keeps the repository-admin bypass, because GitHub does not
 allow approving your own pull request: the owner merges their own pull requests
@@ -159,7 +159,7 @@ and omp plugins under `docs/research/`.
 
 ## Development setup
 
-- Node.js 22.15+ (the CLI migration path needs `node:zlib` zstd for DSH session
+- Node.js 26.15+ (the CLI migration path needs `node:zlib` zstd for DSH session
   logs).
 - pnpm 10 via `corepack enable`; the exact version is pinned by the
   `packageManager` field. Do not use npm or yarn for this repository.

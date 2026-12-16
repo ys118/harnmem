@@ -6,7 +6,7 @@ The `harnmem` command: inspect the store, search/read/write memories, and migrat
 legacy harness memory stores (DSH `dsh-auto-memory`, pi memory, ZCode) into the
 shared `~/.harnmem` plain-file store.
 
-Zero runtime dependencies beyond `@harnmem/core`; runs on Node >= 22.15 (`node:zlib`
+Zero runtime dependencies beyond `@harnmem/core`; runs on Node >= 26.15 (`node:zlib`
 zstd for DSH session logs).
 
 ## Install
