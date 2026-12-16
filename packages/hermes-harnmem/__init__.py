@@ -690,7 +690,7 @@ class HarnmemMemoryProvider(MemoryProvider):
             ready = bool(config["llm"]["url"] and config["llm"]["model"])
             status["extraction_llm"] = "configured" if ready else "missing (set llm_url/llm_model)"
         node_version = bridge.node_version()
-        status["node"] = node_version or "missing (install Node.js 22.15+)"
+        status["node"] = node_version or "missing (install Node.js 26.15+)"
         return status
 
     # ------------------------------------------------------- injection cache

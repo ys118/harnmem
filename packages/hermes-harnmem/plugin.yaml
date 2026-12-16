@@ -4,5 +4,5 @@ description: "HarnMem: cross-harness persistent memory for Hermes Agent — sess
 requires_hermes: ">=0.22.5"
 external_dependencies:
   - name: node
-    install: "https://nodejs.org/en/download — Node.js 22.15 or newer must be on PATH"
+    install: "https://nodejs.org/en/download — Node.js 26.15 or newer must be on PATH"
     check: "node --version"

@@ -19,7 +19,7 @@ memories written there show up in Hermes sessions.
 
 - **Hermes Agent** v0.22.5 or newer (the stable channel; the memory-provider API
   is not versioned upstream, so pin and test against a known release).
-- **Node.js 22.15+** on `PATH` (the plugin vendors the engine but needs the Node
+- **Node.js 26.15+** on `PATH` (the plugin vendors the engine but needs the Node
   runtime). Override the interpreter with `HARNMEM_NODE=/path/to/node` if needed.
 - An OpenAI-compatible endpoint **only** if you enable session-end extraction.
 
@@ -134,7 +134,7 @@ Every subcommand accepts `--json`.
 1. `hermes plugins doctor` reports the provider as loadable;
    `hermes plugins validate <dir> --install-deps` passes.
 2. `hermes memory setup` → HarnMem → `hermes memory status` shows
-   `store: ~/.harnmem`, `mode: read-write`, `node: v22.15+`.
+   `store: ~/.harnmem`, `mode: read-write`, `node: v26.15+`.
 3. With an empty store, `hermes harnmem status` reports zero shards and a new
    session injects no memory text.
 4. `hermes harnmem write --type user --title "Prefers pnpm" --description "Uses pnpm over npm" --content "pnpm 10"`,
@@ -155,7 +155,7 @@ Every subcommand accepts `--json`.
 - **Provider missing from `hermes memory setup`** — the plugin directory must be
   `$HERMES_HOME/plugins/harnmem` and `__init__.py` must import
   `agent.memory_provider`. Run with `HERMES_PLUGINS_DEBUG=1`.
-- **`node` not found / version too old** — the bridge requires Node.js 22.15+.
+- **`node` not found / version too old** — the bridge requires Node.js 26.15+.
   Install it on `PATH` or set `HARNMEM_NODE`.
 - **No memories extracted** — extraction is opt-in and needs an LLM endpoint.
   Check `hermes harnmem status` for `extraction_llm: configured` and read

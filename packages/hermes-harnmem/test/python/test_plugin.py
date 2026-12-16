@@ -295,9 +295,9 @@ class ConfigTests(ProviderTestCase):
         self.assertEqual(by_key["llm_api_key"]["when"], {"auto_extract": "true"})
 
     def test_status_config_is_json_friendly(self):
-        with mock.patch.object(plugin.bridge, "node_version", return_value="v22.15.0"):
+        with mock.patch.object(plugin.bridge, "node_version", return_value="v26.15.0"):
             status = plugin.HarnmemMemoryProvider({}).get_status_config({})
-        self.assertEqual(status["node"], "v22.15.0")
+        self.assertEqual(status["node"], "v26.15.0")
         self.assertEqual(status["mode"], "read-write")
         self.assertIn("store", status)
 

@@ -170,7 +170,7 @@ failures `500`. The browser bundle (`dist/client.js`) is built by `tsdown` into 
 |---|---|---|
 | DSH runtime | `0.2.1-rc.2` | asar probe for `agent/created`, `agent/pre-step`, `session/event`, `agent/disposed`, `systemPrompt.section`, `tools.register`, `defineTool` |
 | DSH checkout used for types | `0.1.3-alpha.1` | `packages/dsh-harnmem/src/dsh-types.d.ts` ambient declarations |
-| Node.js | `>=22.15` | `node:zlib` zstd for migration, `node:test` for tests |
+| Node.js | `>=26.15` | `node:zlib` zstd for migration, `node:test` for tests |
 
 The running host resolves `@deepseek-ai/*` from its own `app.asar`; the rc builds published on
 npm (`0.1.5-rc.3`) are older than the `0.2.1-rc.2` runtime. The adapter therefore compiles

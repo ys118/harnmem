@@ -21,7 +21,7 @@ Writing memories relies on the model calling `harnmem_write` explicitly; end-of-
 
 ## 1. Installation
 
-Prerequisites: **Node.js 22.15+** (repo-wide baseline — root `engines`, README and CI; CLI migration uses `node:zlib` zstd for session-log cwd recovery), pnpm 10, pi 1.3.0, git (optional; used to identify projects by remote).
+Prerequisites: **Node.js 26.15+** (repo-wide baseline — root `engines`, README and CI; CLI migration uses `node:zlib` zstd for session-log cwd recovery), pnpm 10, pi 1.3.0, git (optional; used to identify projects by remote).
 
 ```powershell
 cd <repo>
@@ -275,7 +275,7 @@ harnmem import rollback [runId]  # hard-forget the ids from one run
 harnmem import unresolved      # buckets that could not be attributed
 ```
 
-When running from a checkout without the `harnmem` bin on PATH, use `node packages/cli/dist/main.js import ...` (the whole project requires Node.js 22.15+, see §1).
+When running from a checkout without the `harnmem` bin on PATH, use `node packages/cli/dist/main.js import ...` (the whole project requires Node.js 26.15+, see §1).
 
 Sources and verified results:
 

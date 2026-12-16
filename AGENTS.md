@@ -20,8 +20,8 @@ For every change:
 4. Commit with a Conventional Commit message (`feat:`, `fix:`, `docs:`,
    `test:`, `refactor:`, `chore:`).
 5. Push the branch, then `gh pr create --base master` and wait for the required
-   checks: `build/test (node 22, ubuntu-latest)`, `build/test (node 24,
-   ubuntu-latest)`, `build/test (node 22, windows-latest)`, `evaluation gates`.
+   checks: `build/test (node 26, ubuntu-latest)`, `build/test (node 26,
+   windows-latest)`, `evaluation gates`.
 6. Merge only once those checks are green. GitHub does not allow approving your
    own pull request, so the repository owner merges their own PRs with the admin
    bypass (`gh pr merge --squash --admin`); every other contribution needs the

@@ -9,7 +9,7 @@ Last updated: **2026-10-31** (seven-package audit: 17 of 21 confirmed issues fix
 
 | Item | State |
 | --- | --- |
-| Repository | `github.com/ys118/harnmem` (public), branch `master`, PR-only; required CI checks green on ubuntu-latest (Node 22 and 24) and windows-latest (Node 22), plus the evaluation gate |
+| Repository | `github.com/ys118/harnmem` (public), branch `master`, PR-only; required CI checks green on ubuntu-latest and windows-latest (Node 26), plus the evaluation gate |
 | Latest release | `v0.7.3` (2026-10-31): `@harnmem/core` 0.4.3 rejects unknown project ids on writes instead of orphaning shards (#42), re-bundled/vendored into the engine-embedding adapters, plus `pi-harnmem` 0.4.6 with a preview image for the [pi.dev package gallery](https://pi.dev/packages/pi-harnmem) and the docs-recommended `"*"` host peer ranges |
 | Releases | `v0.1.0` (2026-10-20) through `v0.7.3`: `v0.2.0` DSH adapter and single-store migration, then one adapter or audit wave per release (Claude Code, Codex, opencode, Grok + Cursor, Cursor 0.1.1 packaging fix, Hermes + omp adapters, core project-shard fix, pi.dev gallery metadata for `pi-harnmem`); per-release detail in [`CHANGELOG.md`](../CHANGELOG.md) |
 | Packages (published on npm) | `@harnmem/core` `0.4.3`, `@harnmem/cli` `0.4.1`, `pi-harnmem` `0.4.6`, `dsh-harnmem` `0.4.2`, `claude-harnmem` `0.4.4`, `codex-harnmem` `0.2.4`, `opencode-harnmem` `0.1.2`, `grok-harnmem` `0.1.1`, `cursor-harnmem` `0.1.2`, `omp-harnmem` `0.1.1`; `hermes-harnmem` `0.1.1` is not on npm — it is a Python plugin installed through the Hermes plugin manager |
@@ -17,7 +17,7 @@ Last updated: **2026-10-31** (seven-package audit: 17 of 21 confirmed issues fix
 | Evaluation | functional gates PASS; macro R@10 1.000, MRR 0.891, nDCG@10 0.911; 5 advisory perf gates (see §3) |
 | Gallery | `pi-harnmem` is listed in the [pi.dev package gallery](https://pi.dev/packages/pi-harnmem) since 2026-10-31; ranking is npm-download driven — evidence and monitoring commands in [`research/pi-dev-gallery-publishing.md`](research/pi-dev-gallery-publishing.md) |
 | Real trial | N1 closed 2026-10-25, verdict **useful**; single store since 2026-10-24: legacy memories migrated (N4/N5), `dsh-auto-memory`/`pi-memory` disabled and their stores later deleted, HarnMem is the memory SSOT (user decision 2026-10-25) |
-| Environment | Windows 11, Node 22.15+ (development on 26.x), pnpm 10.33.2, pi 1.3.0, DeepSeek Harness 0.2.x, Claude Code 2.1.310, Codex 0.164/0.165 alpha, opencode 2.1.4, Grok CLI 1.0.70, Cursor desktop 3.27.22, Hermes Agent 0.22.5 (Python 3.14.9), oh-my-pi 18.14.1 |
+| Environment | Windows 11, Node 26.15+ (repository `engines` baseline), pnpm 10.33.2, pi 1.3.0, DeepSeek Harness 0.2.x, Claude Code 2.1.310, Codex 0.164/0.165 alpha, opencode 2.1.4, Grok CLI 1.0.70, Cursor desktop 3.27.22, Hermes Agent 0.22.5 (Python 3.14.9), oh-my-pi 18.14.1 |
 
 **Live trial evidence** (`C:\Users\<user>\.harnmem`):
 

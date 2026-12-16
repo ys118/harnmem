@@ -68,7 +68,7 @@ adapter contract.
 
 ## Requirements
 
-- Node.js >= 18 for the engine (adapters may require newer runtimes).
+- Node.js >= 26.15 (matches the repository `engines` baseline; adapters may require newer runtimes).
 - No network access, no external services, no native modules.
 
 ## License

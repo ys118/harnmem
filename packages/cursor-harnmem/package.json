@@ -36,7 +36,7 @@
     "@harnmem/core": "workspace:*"
   },
   "engines": {
-    "node": ">=22.15"
+    "node": ">=26.15"
   },
   "bin": {
     "cursor-harnmem": "scripts/install.mjs",
