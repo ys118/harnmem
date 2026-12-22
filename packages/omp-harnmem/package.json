@@ -41,9 +41,9 @@
   },
   "devDependencies": {
     "@harnmem/core": "workspace:^",
-    "@oh-my-pi/pi-ai": "18.14.1",
-    "@oh-my-pi/pi-coding-agent": "18.14.1",
-    "tsdown": "^0.23.10"
+    "@oh-my-pi/pi-ai": "19.8.4",
+    "@oh-my-pi/pi-coding-agent": "19.8.4",
+    "tsdown": "^0.23.11"
   },
   "publishConfig": {
     "access": "public"

@@ -43,8 +43,8 @@
     "@earendil-works/pi-ai": "1.10.0",
     "@earendil-works/pi-coding-agent": "1.10.0",
     "@harnmem/core": "workspace:^",
-    "tsdown": "^0.23.10",
-    "typebox": "1.4.9"
+    "tsdown": "^0.23.11",
+    "typebox": "1.4.10"
   },
   "publishConfig": {
     "access": "public"
